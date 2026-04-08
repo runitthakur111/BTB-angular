@@ -1,175 +1,468 @@
-/* GLOBAL */
+/* ================= GLOBAL ================= */
 * {
-    margin: 0;
-    padding: 0;
-    box-sizing: border-box;
-    font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  background: #0f172a;
+  color: #e5e7eb;
+}
+
+.container {
+  width: 90%;
+  max-width: 1200px;
+  margin: auto;
+}
+
+/* ================= HEADER ================= */
+.header {
+  background: rgba(17, 24, 39, 0.85);
+  backdrop-filter: blur(10px);
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  padding: 15px 0;
+
+  .nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
   }
-  
-  .container {
-    width: 90%;
-    max-width: 1200px;
-    margin: auto;
+
+  .logo {
+    font-size: 20px;
+    font-weight: bold;
+    color: #60a5fa;
   }
-  
-  /* HEADER */
-  .header {
-    background: #111827;
-    color: white;
-    padding: 15px 0;
-  
-    .nav {
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-    }
-  
-    .logo {
-      font-size: 1.5rem;
-      font-weight: bold;
-    }
-  
-    nav a {
-      margin: 0 15px;
-      color: white;
-      text-decoration: none;
-    }
-  
-    .login-btn {
-      padding: 8px 16px;
-      border: none;
-      background: #4f46e5;
-      color: white;
-      border-radius: 5px;
-      cursor: pointer;
-    }
-  }
-  
-  /* HERO */
-  .hero {
-    background: linear-gradient(135deg, #4f46e5, #06b6d4);
-    color: white;
-    text-align: center;
-    padding: 100px 20px;
-  
-    h1 {
-      font-size: 3rem;
-    }
-  
-    p {
-      margin: 20px 0;
-      font-size: 1.2rem;
-    }
-  
-    .actions {
-      display: flex;
-      justify-content: center;
-      gap: 15px;
-  
-      button {
-        padding: 12px 25px;
-        border: none;
-        border-radius: 5px;
-        cursor: pointer;
-      }
-  
-      .primary {
-        background: white;
-        color: #4f46e5;
-      }
-  
-      .secondary {
-        background: transparent;
-        border: 1px solid white;
-        color: white;
-      }
+
+  nav a {
+    margin: 0 15px;
+    color: #fff;
+    text-decoration: none;
+    transition: 0.3s;
+
+    &:hover {
+      color: #60a5fa;
     }
   }
-  
-  /* FEATURES */
-  .features {
-    padding: 80px 20px;
-    text-align: center;
-  
-    .grid {
-      display: flex;
-      gap: 20px;
-      justify-content: center;
-      flex-wrap: wrap;
-      margin-top: 40px;
-    }
-  
-    .card {
-      background: #f3f4f6;
-      padding: 25px;
-      border-radius: 10px;
-      width: 300px;
-      transition: 0.3s;
-  
-      &:hover {
-        transform: translateY(-5px);
-      }
+
+  .login-btn {
+    background: #4f46e5;
+    color: #fff;
+    padding: 8px 16px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: 0.3s;
+
+    &:hover {
+      background: #6366f1;
+      transform: scale(1.05);
     }
   }
-  
-  /* ABOUT */
-  .about {
-    background: #111827;
-    color: white;
-    text-align: center;
-    padding: 80px 20px;
+}
+
+/* ================= HERO ================= */
+.hero {
+  padding: 100px 0;
+  background: linear-gradient(to right, #0f172a, #020617);
+}
+
+.hero-wrapper {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 50px;
+  flex-wrap: wrap;
+}
+
+.hero-text {
+  flex: 1;
+
+  h1 {
+    font-size: 3rem;
+    color: #60a5fa;
   }
-  
-  /* CTA */
-  .cta {
+
+  h2 {
+    margin-top: 10px;
+    font-weight: 400;
+    color: #cbd5f5;
+  }
+
+  p {
+    margin: 20px 0;
+    line-height: 1.6;
+    color: #e1a3ff;
+  }
+
+  .actions button {
+    margin-right: 15px;
+    padding: 12px 25px;
+    border-radius: 6px;
+    border: none;
+    cursor: pointer;
+    transition: 0.3s;
+  }
+
+  .primary {
     background: #4f46e5;
     color: white;
-    text-align: center;
-    padding: 60px;
-  
-    button {
-      margin-top: 20px;
-      padding: 12px 30px;
-      border: none;
-      background: white;
-      color: #4f46e5;
-      border-radius: 5px;
-      cursor: pointer;
+
+    &:hover {
+      transform: translateY(-3px);
+      box-shadow: 0 10px 20px rgba(79, 70, 229, 0.4);
     }
   }
-  
-  /* FOOTER */
-  .footer {
-    background: #020617;
+
+  .secondary {
+    background: transparent;
+    border: 1px solid #4f46e5;
+    color: #4f46e5;
+
+    &:hover {
+      background: #4f46e5;
+      color: white;
+    }
+  }
+}
+
+.hero-image {
+  flex: 1;
+
+  img {
+    width: 100%;
+    border-radius: 12px;
+    animation: float 4s ease-in-out infinite;
+  }
+}
+
+/* ================= FEATURES ================= */
+.features {
+  padding: 80px 0;
+  text-align: center;
+  background: #020617;
+
+  h2 {
+    font-size: 2rem;
+  }
+
+  .grid {
+    display: flex;
+    gap: 20px;
+    margin-top: 40px;
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+  .card {
+    width: 300px;
+    background: #111827;
     color: white;
-    padding: 50px 20px;
-  
-    .footer-grid {
-      display: flex;
-      justify-content: space-between;
-      flex-wrap: wrap;
-      gap: 30px;
+    border-radius: 12px;
+    overflow: hidden;
+    transition: 0.4s;
+
+    img {
+      width: 100%;
+      height: 180px;
+      object-fit: cover;
     }
-  
-    .col {
-      min-width: 200px;
-  
-      h4, h3 {
-        margin-bottom: 15px;
-      }
-  
-      a {
-        display: block;
-        margin-bottom: 8px;
-        color: #cbd5f5;
-        text-decoration: none;
-      }
+
+    h3 {
+      margin: 15px;
     }
-  
-    .bottom {
-      text-align: center;
-      margin-top: 30px;
-      font-size: 0.9rem;
-      color: #9ca3af;
+
+    p {
+      padding: 0 15px 20px;
+      line-height: 1.5;
+    }
+
+    &:hover {
+      transform: translateY(-10px) scale(1.03);
+      box-shadow: 0 20px 40px rgba(0, 0, 0, 0.5);
     }
   }
+}
+
+/* ================= ABOUT ================= */
+
+
+.about {
+  position: relative;
+  height: 300px;
+  overflow: hidden;
+}
+
+/* BACKGROUND */
+.about-bg {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* OPTIONAL DARK CENTER */
+.about-overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    to right,
+    rgba(255,255,255,0.9) 0%,
+    rgba(0,0,0,0.7) 50%,
+    rgba(0,0,0,0.7) 100%
+  );
+}
+
+/* SCROLL WRAPPER */
+.scroll-heading {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+}
+
+/* BOTH TEXT COMMON */
+.scroll-heading h2 {
+  position: absolute;
+  white-space: nowrap;
+  font-size: 3.5rem;
+  font-weight: 800;
+  top: 50%;
+  transform: translateY(-50%);
+  animation: scrollText 12s linear infinite;
+}
+
+/* WHITE TEXT (FULL WIDTH) */
+.text-white {
+  color: white;
+  z-index: 2;
+}
+
+/* BLACK TEXT ONLY LEFT SIDE */
+.text-black {
+  color: black;
+  z-index: 3;
+
+  /* THIS IS THE MAGIC 🔥 */
+  clip-path: inset(0 50% 0 0); 
+  /* means: show ONLY left 50% */
+}
+
+/* ANIMATION */
+@keyframes scrollText {
+  0% {
+    transform: translate(100%, -50%);
+  }
+  100% {
+    transform: translate(-100%, -50%);
+  }
+}
+
+/* SCROLL HEADING */
+.scroll-heading {
+  overflow: hidden;
+  white-space: nowrap;
+  width: 100%;
+}
+
+/* TEXT STYLE */
+.scroll-heading h2 {
+  display: inline-block;
+  font-size: 3.5rem;
+  font-weight: 800;
+  letter-spacing: 1px;
+
+  /* MAIN COLOR WHITE */
+  color: white;
+
+  /* GRADIENT MASK EFFECT (WHITE → BLACK) */
+  background: linear-gradient(
+    to left,
+    #ffffff 40%,   /* center/right stays white */
+    #000000 70%    /* left side becomes black */
+  );
+
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+
+  animation: scrollText 12s linear infinite;
+}
+
+/* RIGHT → LEFT ANIMATION */
+@keyframes scrollText {
+  0% {
+    transform: translateX(100%);
+  }
+  100% {
+    transform: translateX(-100%);
+  }
+}
+
+/* BOTTOM TEXT */
+.about-text {
+  max-width: 700px;
+  margin: 60px auto 0;
+  color: #e5e7eb;
+
+  p {
+    margin-bottom: 15px;
+    line-height: 1.7;
+  }
+}
+
+/* scrolling heading */
+.scroll-heading {
+  overflow: hidden;
+  white-space: nowrap;
+  margin-bottom: 40px;
+}
+
+.scroll-heading h2 {
+  display: inline-block;
+  font-size: 3rem;
+  font-weight: bold;
+
+  background: linear-gradient(to right, #ffffff, #000000);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+
+  animation: scrollText 12s linear infinite;
+}
+
+@keyframes scrollText {
+  0% { transform: translateX(100%); }
+  100% { transform: translateX(-100%); }
+}
+
+/* text */
+.about-text {
+  max-width: 600px;
+  margin-left: auto;
+
+  p {
+    margin-bottom: 15px;
+    line-height: 1.7;
+    color: #e5e7eb;
+  }
+}
+
+/* ================= CTA ================= */
+.cta {
+  position: relative;
+  text-align: center;
+  padding: 80px 0;
+  color: white;
+}
+
+.cta-bg {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  filter: brightness(0.5);
+}
+
+.cta-content {
+  position: relative;
+  z-index: 2;
+}
+
+.cta button {
+  margin-top: 20px;
+  padding: 12px 30px;
+  border: none;
+  background: white;
+  color: #4f46e5;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: 0.3s;
+
+  &:hover {
+    transform: scale(1.1);
+  }
+}
+
+/* ================= FOOTER ================= */
+.footer {
+  background: #020617;
+  color: white;
+  padding: 50px 0;
+
+  .footer-grid {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 20px;
+  }
+
+  .col h4 {
+    margin-bottom: 10px;
+  }
+
+  .col a {
+    display: block;
+    color: #cbd5f5;
+    margin-bottom: 8px;
+    text-decoration: none;
+
+    &:hover {
+      color: #60a5fa;
+    }
+  }
+
+  .bottom {
+    text-align: center;
+    margin-top: 30px;
+    font-size: 14px;
+    color: #94a3b8;
+  }
+}
+
+/* ================= ANIMATIONS ================= */
+@keyframes float {
+  0% { transform: translateY(0); }
+  50% { transform: translateY(-12px); }
+  100% { transform: translateY(0); }
+}
+
+/* fade up */
+.fade-up {
+  opacity: 0;
+  transform: translateY(40px);
+  animation: fadeUp 1s ease forwards;
+}
+
+@keyframes fadeUp {
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* ================= RESPONSIVE ================= */
+@media (max-width: 768px) {
+  .hero-wrapper,
+  .about-wrapper {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .about-bg {
+    width: 100%;
+    height: 40%;
+  }
+
+  .about-text {
+    margin-left: 0;
+  }
+
+  .hero-text h1 {
+    font-size: 2rem;
+  }
+}

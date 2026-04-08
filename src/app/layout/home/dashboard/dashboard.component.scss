@@ -1,0 +1,135 @@
+.dashboard {
+    display: flex;
+    min-height: 100vh;
+  }
+  
+  /* SIDEBAR */
+  .sidebar {
+    width: 220px;
+    background: #111827;
+    color: white;
+    padding: 20px;
+  
+    .logo {
+      font-size: 1.5rem;
+      font-weight: bold;
+      margin-bottom: 30px;
+    }
+  
+    nav a {
+      display: block;
+      padding: 10px;
+      margin-bottom: 10px;
+      cursor: pointer;
+      border-radius: 6px;
+  
+      &:hover,
+      &.active {
+        background: #4f46e5;
+      }
+    }
+  }
+  
+  /* MAIN */
+  .main {
+    flex: 1;
+    background: #f9fafb;
+    padding: 20px;
+  }
+  
+  /* TOPBAR */
+  .topbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+  
+    button {
+      padding: 6px 12px;
+      background: #4f46e5;
+      color: white;
+      border: none;
+      border-radius: 5px;
+    }
+  }
+  
+  /* STATS */
+  .stats {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 20px;
+  
+    .card {
+      background: white;
+      padding: 20px;
+      border-radius: 10px;
+      text-align: center;
+      box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+  
+      h3 {
+        font-size: 2rem;
+        color: #4f46e5;
+      }
+  
+      p {
+        color: #6b7280;
+      }
+    }
+  }
+  
+  /* GRID */
+  .content-grid {
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    gap: 20px;
+    margin-top: 20px;
+  }
+  
+  /* CHART */
+  .chart {
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+  }
+  
+  /* ACTIVITY */
+  .activity {
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+  
+    ul {
+      list-style: none;
+  
+      li {
+        padding: 10px 0;
+        border-bottom: 1px solid #eee;
+      }
+    }
+  }
+  
+  /* TABLE */
+  .table-section {
+    margin-top: 20px;
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+  
+    table {
+      width: 100%;
+      border-collapse: collapse;
+  
+      th, td {
+        text-align: left;
+        padding: 10px;
+      }
+  
+      th {
+        background: #f3f4f6;
+      }
+  
+      tr {
+        border-bottom: 1px solid #eee;
+      }
+    }
+  }

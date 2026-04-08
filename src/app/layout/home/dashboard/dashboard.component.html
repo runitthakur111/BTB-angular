@@ -1,1 +1,112 @@
-<p>dashboard works!</p>
+<section class="dashboard">
+
+    <!-- SIDEBAR -->
+    <aside class="sidebar">
+      <div class="logo">BTB</div>
+  
+      <nav>
+        <a class="active">Dashboard</a>
+        <a>Analytics</a>
+        <a>Projects</a>
+        <a>Settings</a>
+      </nav>
+    </aside>
+  
+    <!-- MAIN CONTENT -->
+    <div class="main">
+  
+      <!-- TOPBAR -->
+      <header class="topbar">
+        <h2>Dashboard</h2>
+  
+        <div class="user">
+          <span>Hi, User</span>
+          <button>Logout</button>
+        </div>
+      </header>
+  
+      <!-- STATS -->
+      <div class="stats">
+        <div class="card">
+          <h3>120</h3>
+          <p>Total Projects</p>
+        </div>
+  
+        <div class="card">
+          <h3>75</h3>
+          <p>Active Users</p>
+        </div>
+  
+        <div class="card">
+          <h3>$12K</h3>
+          <p>Revenue</p>
+        </div>
+  
+        <div class="card">
+          <h3>24</h3>
+          <p>Pending Tasks</p>
+        </div>
+      </div>
+  
+      <!-- CHART + ACTIVITY -->
+      <div class="content-grid">
+  
+        <div class="chart">
+          <h3>Performance Overview</h3>
+          <canvas id="chart"></canvas>
+        </div>
+  
+        <div class="activity">
+          <h3>Recent Activity</h3>
+  
+          <ul>
+            <li>New project created</li>
+            <li>User registered</li>
+            <li>Payment received</li>
+            <li>Server updated</li>
+          </ul>
+        </div>
+  
+      </div>
+  
+      <!-- TABLE -->
+      <div class="table-section">
+        <h3>Recent Projects</h3>
+  
+        <table>
+          <thead>
+            <tr>
+              <th>Name</th>
+              <th>Status</th>
+              <th>Team</th>
+              <th>Progress</th>
+            </tr>
+          </thead>
+  
+          <tbody>
+            <tr>
+              <td>Website Redesign</td>
+              <td>In Progress</td>
+              <td>5 Members</td>
+              <td>70%</td>
+            </tr>
+  
+            <tr>
+              <td>Mobile App</td>
+              <td>Completed</td>
+              <td>3 Members</td>
+              <td>100%</td>
+            </tr>
+  
+            <tr>
+              <td>CRM System</td>
+              <td>Pending</td>
+              <td>4 Members</td>
+              <td>30%</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+  
+    </div>
+  </section>

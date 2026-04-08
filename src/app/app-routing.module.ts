@@ -2,7 +2,9 @@ import { NgModule } from '@angular/core';
 import { RouterModule, Routes } from '@angular/router';
 
 const routes: Routes = [
-  {path:'',loadChildren:()=>import('./layout/home/home.module').then(m=>m.HomeModule)}
+  {path:'',loadChildren:()=>import('./layout/home/home.module').then(m=>m.HomeModule)},
+  {path:'auth',loadChildren:()=>import('./layout/auth/auth.module').then(m=>m.AuthModule)},
+  {path:'common',loadChildren:()=>import('./layout/common/common.module').then(m=>m.CommonModule)}
 ];
 
 

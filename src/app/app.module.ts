@@ -1,8 +1,10 @@
+import { CommonModule } from '@angular/common';
 import { NgModule } from '@angular/core';
 import { BrowserModule } from '@angular/platform-browser';
 
 import { AppRoutingModule } from './app-routing.module';
 import { AppComponent } from './app.component';
+import { AuthModule } from './layout/auth/auth.module';
 import { HomeModule } from './layout/home/home.module';
 
 @NgModule({
@@ -12,7 +14,9 @@ import { HomeModule } from './layout/home/home.module';
   imports: [
     BrowserModule,
     AppRoutingModule,
-    HomeModule
+    HomeModule,
+    AuthModule,
+    CommonModule
   ],
   providers: [],
   bootstrap: [AppComponent]

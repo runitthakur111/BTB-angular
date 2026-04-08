@@ -1,0 +1,143 @@
+/* MAIN */
+
+.contact {
+    background: #0f172a;
+    color: #e5e7eb;
+  }
+  
+  /* ================= HERO (FULL WIDTH) ================= */
+  .contact-hero {
+    position: relative;
+    width: 100%;
+    height: 300px;
+    overflow: hidden;
+  }
+  
+  .contact-bg {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
+  
+  .contact-overlay {
+    position: absolute;
+    inset: 0;
+    background: rgba(0,0,0,0.6);
+  }
+  
+  .contact-hero-content {
+    position: relative;
+    z-index: 2;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+  
+    h1 {
+      font-size: 3rem;
+      color: #60a5fa;
+    }
+  
+    p {
+      margin-top: 10px;
+      color: #cbd5f5;
+    }
+  }
+  
+  /* ================= CONTENT ================= */
+  .contact-content {
+    padding: 80px 0;
+  }
+  
+  /* FLEX LAYOUT */
+  .contact-wrapper {
+    display: flex;
+    gap: 50px;
+    flex-wrap: wrap;
+  }
+  
+  /* LEFT */
+  .contact-info {
+    flex: 1;
+  
+    h2 {
+      margin-bottom: 20px;
+    }
+  
+    p {
+      margin-bottom: 20px;
+      color: #cbd5f5;
+    }
+  
+    .info-box {
+      margin-bottom: 20px;
+  
+      h4 {
+        color: #60a5fa;
+        margin-bottom: 5px;
+      }
+  
+      p {
+        margin: 0;
+        color: #e5e7eb;
+      }
+    }
+  }
+  
+  /* RIGHT */
+  .contact-form {
+    flex: 1;
+    background: #111827;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.5);
+  
+    h2 {
+      margin-bottom: 20px;
+    }
+  
+    .form-group {
+      margin-bottom: 20px;
+  
+      input,
+      textarea {
+        width: 100%;
+        padding: 12px;
+        border-radius: 6px;
+        border: none;
+        outline: none;
+        background: #020617;
+        color: white;
+      }
+    }
+  
+    button {
+      width: 100%;
+      padding: 12px;
+      border: none;
+      background: #4f46e5;
+      color: white;
+      border-radius: 6px;
+      cursor: pointer;
+      transition: 0.3s;
+  
+      &:hover {
+        background: #6366f1;
+        transform: scale(1.03);
+      }
+    }
+  }
+  
+  /* ================= RESPONSIVE ================= */
+  @media (max-width: 768px) {
+    .contact-wrapper {
+      flex-direction: column;
+    }
+  
+    .contact-hero-content h1 {
+      font-size: 2rem;
+    }
+  }
